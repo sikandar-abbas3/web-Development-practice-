@@ -1,2 +1,3 @@
-# web-Development-practice-
-This repository is for practice web development .
+# Web-Development-practice-
+This is my Practice repository of web development .
+Author - Sikandar Abbas
